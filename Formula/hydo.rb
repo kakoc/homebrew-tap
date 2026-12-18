@@ -14,8 +14,8 @@
 class Hydo < Formula
   desc "Deterministic fault testing of whole systems in a reproducible virtual machine"
   homepage "https://github.com/kakoc/hydo"
-  url "https://github.com/kakoc/hydo/releases/download/v0.12.0/hydo-mac-0.12.0.tar.gz"
-  sha256 "2a5b1c8439493a92bf4e3217e7f6564166b8f13345f472ab02bbda0dbc0ab8e7"
+  url "https://github.com/kakoc/hydo/releases/download/v0.13.0/hydo-mac-0.13.0.tar.gz"
+  sha256 "e2b781368a4bd73d28d9cdea7c4732ecb3f3e0e077bc9a39c93f85efc46d89c9"
   # hydo's own code. hydo's Linux kernel module (GPL-2.0-only) is in the Linux release only and
   # not in this tarball. The tarball also carries third-party software under its own licenses,
   # among them the arm64 Linux guest kernels and BusyBox (GPL-2.0-only); THIRD-PARTY.md and
